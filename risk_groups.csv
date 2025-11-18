@@ -1,0 +1,8 @@
+Cohort,Condition,N,Diabetes %
+Elderly,age >= 60,25054,19.685479364572522
+Overweight,bmi >= 30,23527,17.979342882645472
+Hypertension,hypertension == 1,7485,27.895791583166336
+Heart Disease,heart_disease == 1,3942,32.141045154743786
+High Glucose,blood_glucose_level >= 180,10876,36.07024641412284
+Smokers,"smoking_history in ['current','ever','former','former'] or smoking_history.str.contains('former')",22641,13.290049026103087
+Smokers,"smoking_history in {current, ever, former}",22641,13.290049026103087
